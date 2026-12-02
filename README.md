@@ -1,6 +1,8 @@
 # One-Star Reviews of Planet Earth
 
 [![make.fun](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b.svg)](https://make.fun/c/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
+[![rank](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/Fauziwildan0856/makefun-planet-earth-review-20261202/rank.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
+[![reward](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/Fauziwildan0856/makefun-planet-earth-review-20261202/reward.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b?utm_source=github&utm_medium=readme&utm_campaign=u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
 
 A one-line, 1-star review of Planet Earth — written as a tenant's
 complaint about a rented flat with a bad landlord.
